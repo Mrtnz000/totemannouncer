@@ -26,7 +26,7 @@ jobs:
 
       - name: Compile plugin
         run: |
-          unzip TotemAnnouncer-source.zip -d source
+          unzip TotemAnnouncer-1.1.0-source.zip -d source
           gradle -p source/TotemAnnouncer build
 
       - name: Upload JAR
